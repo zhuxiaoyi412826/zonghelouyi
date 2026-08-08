@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Studio 游戏展示与互动社区",
+  "description": "多款精选独立游戏作品展示平台，支持玩家实时互动评论、星级评分、筛选分类与在线极速试玩体验。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
